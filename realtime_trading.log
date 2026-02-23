@@ -1,0 +1,940 @@
+2026-02-19 17:21:43 - Using proactor: IocpProactor
+2026-02-19 17:21:43 - Entering download()
+2026-02-19 17:21:43 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 17:21:43 -  Entering history()
+2026-02-19 17:21:43 - ('CREATE TABLE IF NOT EXISTS "_tz_kv" ("key" VARCHAR(255) NOT NULL PRIMARY KEY, "value" VARCHAR(255)) WITHOUT ROWID', [])
+2026-02-19 17:21:43 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 17:21:43 -   Entering history()
+2026-02-19 17:21:43 - GC=F: Yahoo GET parameters: {'range': '7d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:21:43 -    Entering get()
+2026-02-19 17:21:43 -     Entering _make_request()
+2026-02-19 17:21:43 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 17:21:43 - params={'range': '7d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:21:43 -      Entering _get_cookie_and_crumb()
+2026-02-19 17:21:43 - cookie_mode = 'basic'
+2026-02-19 17:21:43 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 17:21:43 -        Entering _get_cookie_basic()
+2026-02-19 17:21:43 -         Entering _load_cookie_curlCffi()
+2026-02-19 17:21:43 - ('CREATE TABLE IF NOT EXISTS "_cookieschema" ("strategy" VARCHAR(255) NOT NULL PRIMARY KEY, "fetch_date" DATETIME NOT NULL, "cookie_bytes" BLOB NOT NULL) WITHOUT ROWID', [])
+2026-02-19 17:21:43 - ('SELECT "t1"."strategy", "t1"."fetch_date", "t1"."cookie_bytes" FROM "_cookieschema" AS "t1" WHERE ("t1"."strategy" = ?) LIMIT ? OFFSET ?', ['curlCffi', 1, 0])
+2026-02-19 17:21:43 -         Exiting _load_cookie_curlCffi()
+2026-02-19 17:21:43 - reusing persistent cookie
+2026-02-19 17:21:43 -        Exiting _get_cookie_basic()
+2026-02-19 17:21:43 -        Entering _get_crumb_basic()
+2026-02-19 17:21:43 -         Entering _get_cookie_basic()
+2026-02-19 17:21:43 - reusing cookie
+2026-02-19 17:21:43 -         Exiting _get_cookie_basic()
+2026-02-19 17:21:44 - crumb = 'Fu35KFQTz04'
+2026-02-19 17:21:44 -        Exiting _get_crumb_basic()
+2026-02-19 17:21:44 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 17:21:44 -      Exiting _get_cookie_and_crumb()
+2026-02-19 17:21:45 - response code=200
+2026-02-19 17:21:45 -     Exiting _make_request()
+2026-02-19 17:21:45 -    Exiting get()
+2026-02-19 17:21:45 - GC=F: yfinance received OHLC data: 2026-02-11 05:00:00 -> 2026-02-19 11:41:33
+2026-02-19 17:21:45 - GC=F: OHLC after cleaning: 2026-02-11 00:00:00-05:00 -> 2026-02-19 06:41:33-05:00
+2026-02-19 17:21:45 - GC=F: OHLC after combining events: 2026-02-11 00:00:00-05:00 -> 2026-02-19 06:41:33-05:00
+2026-02-19 17:21:45 - GC=F: yfinance returning OHLC: 2026-02-11 00:00:00-05:00 -> 2026-02-19 06:41:00-05:00
+2026-02-19 17:21:45 -   Exiting history()
+2026-02-19 17:21:45 -  Exiting history()
+2026-02-19 17:21:45 - Exiting download()
+2026-02-19 17:21:45 - Buffer updated, size: 1
+2026-02-19 17:21:45 - Buffering: 1/29 points, ~28m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 2
+2026-02-19 17:21:45 - Buffering: 2/29 points, ~27m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 3
+2026-02-19 17:21:45 - Buffering: 3/29 points, ~26m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 4
+2026-02-19 17:21:45 - Buffering: 4/29 points, ~25m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 5
+2026-02-19 17:21:45 - Buffering: 5/29 points, ~24m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 6
+2026-02-19 17:21:45 - Buffering: 6/29 points, ~23m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 7
+2026-02-19 17:21:45 - Buffering: 7/29 points, ~22m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 8
+2026-02-19 17:21:45 - Buffering: 8/29 points, ~21m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 9
+2026-02-19 17:21:45 - Buffering: 9/29 points, ~20m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 10
+2026-02-19 17:21:45 - Buffering: 10/29 points, ~19m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 11
+2026-02-19 17:21:45 - Buffering: 11/29 points, ~18m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 12
+2026-02-19 17:21:45 - Buffering: 12/29 points, ~17m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 13
+2026-02-19 17:21:45 - Buffering: 13/29 points, ~16m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 14
+2026-02-19 17:21:45 - Buffering: 14/29 points, ~15m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 15
+2026-02-19 17:21:45 - Buffering: 15/29 points, ~14m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 16
+2026-02-19 17:21:45 - Buffering: 16/29 points, ~13m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 17
+2026-02-19 17:21:45 - Buffering: 17/29 points, ~12m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 18
+2026-02-19 17:21:45 - Buffering: 18/29 points, ~11m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 19
+2026-02-19 17:21:45 - Buffering: 19/29 points, ~10m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 20
+2026-02-19 17:21:45 - Buffering: 20/29 points, ~9m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 21
+2026-02-19 17:21:45 - Buffering: 21/29 points, ~8m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 22
+2026-02-19 17:21:45 - Buffering: 22/29 points, ~7m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 23
+2026-02-19 17:21:45 - Buffering: 23/29 points, ~6m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 24
+2026-02-19 17:21:45 - Buffering: 24/29 points, ~5m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 25
+2026-02-19 17:21:45 - Buffering: 25/29 points, ~4m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 26
+2026-02-19 17:21:45 - Buffering: 26/29 points, ~3m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 27
+2026-02-19 17:21:45 - Buffering: 27/29 points, ~2m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 28
+2026-02-19 17:21:45 - Buffering: 28/29 points, ~1m remaining
+2026-02-19 17:21:45 - Buffer updated, size: 29
+2026-02-19 17:21:45 - Scaler fitted with 29 points, trading can begin
+2026-02-19 17:21:45 - Ticker GC=F, Attempt 1: Pre-populated 29 historical points (2026-02-11 05:00:00+00:00 to 2026-02-19 11:41:00+00:00)
+2026-02-19 17:21:47 - Attempting to fetch data for GC=F
+2026-02-19 17:21:47 - Entering download()
+2026-02-19 17:21:47 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 17:21:47 -  Entering history()
+2026-02-19 17:21:47 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 17:21:47 -   Entering history()
+2026-02-19 17:21:47 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:21:47 -    Entering get()
+2026-02-19 17:21:47 -     Entering _make_request()
+2026-02-19 17:21:47 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 17:21:47 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:21:47 -      Entering _get_cookie_and_crumb()
+2026-02-19 17:21:47 - cookie_mode = 'basic'
+2026-02-19 17:21:47 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 17:21:47 -        Entering _get_cookie_basic()
+2026-02-19 17:21:47 - reusing cookie
+2026-02-19 17:21:47 -        Exiting _get_cookie_basic()
+2026-02-19 17:21:47 -        Entering _get_crumb_basic()
+2026-02-19 17:21:47 - reusing crumb
+2026-02-19 17:21:47 -        Exiting _get_crumb_basic()
+2026-02-19 17:21:47 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 17:21:47 -      Exiting _get_cookie_and_crumb()
+2026-02-19 17:21:47 - response code=200
+2026-02-19 17:21:47 -     Exiting _make_request()
+2026-02-19 17:21:47 -    Exiting get()
+2026-02-19 17:21:47 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 11:41:44
+2026-02-19 17:21:47 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:41:44-05:00
+2026-02-19 17:21:47 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:41:44-05:00
+2026-02-19 17:21:47 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:41:00-05:00
+2026-02-19 17:21:47 -   Exiting history()
+2026-02-19 17:21:47 -  Exiting history()
+2026-02-19 17:21:47 - Exiting download()
+2026-02-19 17:21:47 - Fetched data for GC=F at 2026-02-19 11:41:00+00:00: [5003.79980469 5006.20019531 5003.79980469 5005.            0.        ]
+2026-02-19 17:21:47 - Reached 29/29 points
+2026-02-19 17:21:47 - Continued buffering at 29 points
+2026-02-19 17:21:47 - Buffer updated, size: 30
+2026-02-19 17:21:47 - 2026-02-19 17:11:00+05:30 | Price: $5005.00 | Signal: 0.365 | Signal Std: 0.529 | Action: SELL | Portfolio: $10000000.00 | Trades Today: 0/1000
+2026-02-19 17:21:47 - Raw logits: [nan, nan, nan]
+2026-02-19 17:21:47 - Raw action probabilities: [0.9438251256942749, 0.00435585156083107, 0.05181901529431343]
+2026-02-19 17:21:47 - Trade attempt: 1
+2026-02-19 17:22:47 - Attempting to fetch data for GC=F
+2026-02-19 17:22:47 - Entering download()
+2026-02-19 17:22:47 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 17:22:47 -  Entering history()
+2026-02-19 17:22:47 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 17:22:47 -   Entering history()
+2026-02-19 17:22:47 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:22:47 -    Entering get()
+2026-02-19 17:22:47 -     Entering _make_request()
+2026-02-19 17:22:47 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 17:22:47 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:22:47 -      Entering _get_cookie_and_crumb()
+2026-02-19 17:22:47 - cookie_mode = 'basic'
+2026-02-19 17:22:47 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 17:22:47 -        Entering _get_cookie_basic()
+2026-02-19 17:22:47 - reusing cookie
+2026-02-19 17:22:47 -        Exiting _get_cookie_basic()
+2026-02-19 17:22:47 -        Entering _get_crumb_basic()
+2026-02-19 17:22:47 - reusing crumb
+2026-02-19 17:22:47 -        Exiting _get_crumb_basic()
+2026-02-19 17:22:47 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 17:22:47 -      Exiting _get_cookie_and_crumb()
+2026-02-19 17:22:48 - response code=200
+2026-02-19 17:22:48 -     Exiting _make_request()
+2026-02-19 17:22:48 -    Exiting get()
+2026-02-19 17:22:48 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 11:42:30
+2026-02-19 17:22:48 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:42:30-05:00
+2026-02-19 17:22:48 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:42:30-05:00
+2026-02-19 17:22:48 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:42:00-05:00
+2026-02-19 17:22:48 -   Exiting history()
+2026-02-19 17:22:48 -  Exiting history()
+2026-02-19 17:22:48 - Exiting download()
+2026-02-19 17:22:48 - Fetched data for GC=F at 2026-02-19 11:42:00+00:00: [5005.         5005.20019531 5004.10009766 5004.70019531    0.        ]
+2026-02-19 17:22:48 - Buffer updated, size: 30
+2026-02-19 17:22:48 - 2026-02-19 17:12:00+05:30 | Price: $5004.70 | Signal: 0.499 | Signal Std: 0.173 | Action: BUY | Portfolio: $10000000.00 | Trades Today: 1/1000
+2026-02-19 17:22:48 - Raw logits: [nan, nan, nan]
+2026-02-19 17:22:48 - Raw action probabilities: [0.3322400748729706, 0.5072234869003296, 0.16053642332553864]
+2026-02-19 17:22:48 - Trade attempt: 2
+2026-02-19 17:23:48 - Attempting to fetch data for GC=F
+2026-02-19 17:23:48 - Entering download()
+2026-02-19 17:23:48 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 17:23:48 -  Entering history()
+2026-02-19 17:23:48 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 17:23:48 -   Entering history()
+2026-02-19 17:23:48 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:23:48 -    Entering get()
+2026-02-19 17:23:48 -     Entering _make_request()
+2026-02-19 17:23:48 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 17:23:48 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:23:48 -      Entering _get_cookie_and_crumb()
+2026-02-19 17:23:48 - cookie_mode = 'basic'
+2026-02-19 17:23:48 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 17:23:48 -        Entering _get_cookie_basic()
+2026-02-19 17:23:48 - reusing cookie
+2026-02-19 17:23:48 -        Exiting _get_cookie_basic()
+2026-02-19 17:23:48 -        Entering _get_crumb_basic()
+2026-02-19 17:23:48 - reusing crumb
+2026-02-19 17:23:48 -        Exiting _get_crumb_basic()
+2026-02-19 17:23:48 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 17:23:48 -      Exiting _get_cookie_and_crumb()
+2026-02-19 17:23:48 - response code=200
+2026-02-19 17:23:48 -     Exiting _make_request()
+2026-02-19 17:23:48 -    Exiting get()
+2026-02-19 17:23:48 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 11:43:35
+2026-02-19 17:23:48 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:43:35-05:00
+2026-02-19 17:23:48 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:43:35-05:00
+2026-02-19 17:23:48 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:43:00-05:00
+2026-02-19 17:23:48 -   Exiting history()
+2026-02-19 17:23:48 -  Exiting history()
+2026-02-19 17:23:48 - Exiting download()
+2026-02-19 17:23:48 - Fetched data for GC=F at 2026-02-19 11:43:00+00:00: [5004.60009766 5005.10009766 5003.5        5003.79980469    0.        ]
+2026-02-19 17:23:48 - Buffer updated, size: 30
+2026-02-19 17:23:48 - 2026-02-19 17:13:00+05:30 | Price: $5003.80 | Signal: 0.509 | Signal Std: 0.319 | Action: SELL | Portfolio: $9999999.10 | Trades Today: 2/1000
+2026-02-19 17:23:48 - Raw logits: [nan, nan, nan]
+2026-02-19 17:23:48 - Raw action probabilities: [0.34665557742118835, 0.008199967443943024, 0.6451444625854492]
+2026-02-19 17:23:48 - Trade attempt: 3
+2026-02-19 17:24:48 - Attempting to fetch data for GC=F
+2026-02-19 17:24:48 - Entering download()
+2026-02-19 17:24:48 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 17:24:48 -  Entering history()
+2026-02-19 17:24:48 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 17:24:48 -   Entering history()
+2026-02-19 17:24:48 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:24:48 -    Entering get()
+2026-02-19 17:24:48 -     Entering _make_request()
+2026-02-19 17:24:48 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 17:24:48 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:24:48 -      Entering _get_cookie_and_crumb()
+2026-02-19 17:24:48 - cookie_mode = 'basic'
+2026-02-19 17:24:48 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 17:24:48 -        Entering _get_cookie_basic()
+2026-02-19 17:24:48 - reusing cookie
+2026-02-19 17:24:48 -        Exiting _get_cookie_basic()
+2026-02-19 17:24:48 -        Entering _get_crumb_basic()
+2026-02-19 17:24:48 - reusing crumb
+2026-02-19 17:24:48 -        Exiting _get_crumb_basic()
+2026-02-19 17:24:48 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 17:24:48 -      Exiting _get_cookie_and_crumb()
+2026-02-19 17:24:49 - response code=200
+2026-02-19 17:24:49 -     Exiting _make_request()
+2026-02-19 17:24:49 -    Exiting get()
+2026-02-19 17:24:49 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 11:44:42
+2026-02-19 17:24:49 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:44:42-05:00
+2026-02-19 17:24:49 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:44:42-05:00
+2026-02-19 17:24:49 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:44:00-05:00
+2026-02-19 17:24:49 -   Exiting history()
+2026-02-19 17:24:49 -  Exiting history()
+2026-02-19 17:24:49 - Exiting download()
+2026-02-19 17:24:49 - Fetched data for GC=F at 2026-02-19 11:44:00+00:00: [5003.39990234 5003.39990234 5002.10009766 5002.79980469    0.        ]
+2026-02-19 17:24:49 - Buffer updated, size: 30
+2026-02-19 17:24:49 - 2026-02-19 17:14:00+05:30 | Price: $5002.80 | Signal: 0.392 | Signal Std: 0.370 | Action: BUY | Portfolio: $9999999.10 | Trades Today: 3/1000
+2026-02-19 17:24:49 - Raw logits: [nan, nan, nan]
+2026-02-19 17:24:49 - Raw action probabilities: [0.7573399543762207, 0.07340976595878601, 0.16925029456615448]
+2026-02-19 17:24:49 - Trade attempt: 4
+2026-02-19 17:25:49 - Attempting to fetch data for GC=F
+2026-02-19 17:25:49 - Entering download()
+2026-02-19 17:25:49 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 17:25:49 -  Entering history()
+2026-02-19 17:25:49 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 17:25:49 -   Entering history()
+2026-02-19 17:25:49 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:25:49 -    Entering get()
+2026-02-19 17:25:49 -     Entering _make_request()
+2026-02-19 17:25:49 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 17:25:49 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:25:49 -      Entering _get_cookie_and_crumb()
+2026-02-19 17:25:49 - cookie_mode = 'basic'
+2026-02-19 17:25:49 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 17:25:49 -        Entering _get_cookie_basic()
+2026-02-19 17:25:49 - reusing cookie
+2026-02-19 17:25:49 -        Exiting _get_cookie_basic()
+2026-02-19 17:25:49 -        Entering _get_crumb_basic()
+2026-02-19 17:25:49 - reusing crumb
+2026-02-19 17:25:49 -        Exiting _get_crumb_basic()
+2026-02-19 17:25:49 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 17:25:49 -      Exiting _get_cookie_and_crumb()
+2026-02-19 17:25:49 - response code=200
+2026-02-19 17:25:49 -     Exiting _make_request()
+2026-02-19 17:25:49 -    Exiting get()
+2026-02-19 17:25:49 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 11:45:42
+2026-02-19 17:25:49 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:45:42-05:00
+2026-02-19 17:25:49 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:45:42-05:00
+2026-02-19 17:25:49 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:45:00-05:00
+2026-02-19 17:25:49 -   Exiting history()
+2026-02-19 17:25:49 -  Exiting history()
+2026-02-19 17:25:49 - Exiting download()
+2026-02-19 17:25:49 - Fetched data for GC=F at 2026-02-19 11:45:00+00:00: [5001.60009766 5004.         5001.         5003.10009766    0.        ]
+2026-02-19 17:25:49 - Buffer updated, size: 30
+2026-02-19 17:25:49 - 2026-02-19 17:15:00+05:30 | Price: $5003.10 | Signal: 0.356 | Signal Std: 0.480 | Action: HOLD | Portfolio: $9999999.40 | Trades Today: 3/1000
+2026-02-19 17:25:49 - Raw logits: [nan, nan, nan]
+2026-02-19 17:25:49 - Raw action probabilities: [0.06534407287836075, 0.8873937129974365, 0.04726222902536392]
+2026-02-19 17:25:49 - Trade attempt: 5
+2026-02-19 17:25:49 - Saved model checkpoints
+2026-02-19 17:26:49 - Attempting to fetch data for GC=F
+2026-02-19 17:26:49 - Entering download()
+2026-02-19 17:26:49 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 17:26:49 -  Entering history()
+2026-02-19 17:26:49 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 17:26:49 -   Entering history()
+2026-02-19 17:26:49 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:26:49 -    Entering get()
+2026-02-19 17:26:49 -     Entering _make_request()
+2026-02-19 17:26:49 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 17:26:49 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:26:49 -      Entering _get_cookie_and_crumb()
+2026-02-19 17:26:49 - cookie_mode = 'basic'
+2026-02-19 17:26:49 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 17:26:49 -        Entering _get_cookie_basic()
+2026-02-19 17:26:49 - reusing cookie
+2026-02-19 17:26:49 -        Exiting _get_cookie_basic()
+2026-02-19 17:26:49 -        Entering _get_crumb_basic()
+2026-02-19 17:26:49 - reusing crumb
+2026-02-19 17:26:49 -        Exiting _get_crumb_basic()
+2026-02-19 17:26:49 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 17:26:49 -      Exiting _get_cookie_and_crumb()
+2026-02-19 17:26:50 - response code=200
+2026-02-19 17:26:50 -     Exiting _make_request()
+2026-02-19 17:26:50 -    Exiting get()
+2026-02-19 17:26:50 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 11:46:41
+2026-02-19 17:26:50 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:46:41-05:00
+2026-02-19 17:26:50 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:46:41-05:00
+2026-02-19 17:26:50 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:46:00-05:00
+2026-02-19 17:26:50 -   Exiting history()
+2026-02-19 17:26:50 -  Exiting history()
+2026-02-19 17:26:50 - Exiting download()
+2026-02-19 17:26:50 - Fetched data for GC=F at 2026-02-19 11:46:00+00:00: [5002.5        5003.60009766 5001.79980469 5003.29980469    0.        ]
+2026-02-19 17:26:50 - Buffer updated, size: 30
+2026-02-19 17:26:50 - 2026-02-19 17:16:00+05:30 | Price: $5003.30 | Signal: 0.387 | Signal Std: 0.440 | Action: BUY | Portfolio: $9999999.60 | Trades Today: 4/1000
+2026-02-19 17:26:50 - Raw logits: [nan, nan, nan]
+2026-02-19 17:26:50 - Raw action probabilities: [0.1312418431043625, 0.8380721211433411, 0.030686059966683388]
+2026-02-19 17:26:50 - Trade attempt: 6
+2026-02-19 17:27:50 - Attempting to fetch data for GC=F
+2026-02-19 17:27:50 - Entering download()
+2026-02-19 17:27:50 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 17:27:50 -  Entering history()
+2026-02-19 17:27:50 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 17:27:50 -   Entering history()
+2026-02-19 17:27:50 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:27:50 -    Entering get()
+2026-02-19 17:27:50 -     Entering _make_request()
+2026-02-19 17:27:50 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 17:27:50 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:27:50 -      Entering _get_cookie_and_crumb()
+2026-02-19 17:27:50 - cookie_mode = 'basic'
+2026-02-19 17:27:50 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 17:27:50 -        Entering _get_cookie_basic()
+2026-02-19 17:27:50 - reusing cookie
+2026-02-19 17:27:50 -        Exiting _get_cookie_basic()
+2026-02-19 17:27:50 -        Entering _get_crumb_basic()
+2026-02-19 17:27:50 - reusing crumb
+2026-02-19 17:27:50 -        Exiting _get_crumb_basic()
+2026-02-19 17:27:50 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 17:27:50 -      Exiting _get_cookie_and_crumb()
+2026-02-19 17:27:50 - response code=200
+2026-02-19 17:27:50 -     Exiting _make_request()
+2026-02-19 17:27:50 -    Exiting get()
+2026-02-19 17:27:50 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 11:47:41
+2026-02-19 17:27:50 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:47:41-05:00
+2026-02-19 17:27:50 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:47:41-05:00
+2026-02-19 17:27:50 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:47:00-05:00
+2026-02-19 17:27:50 -   Exiting history()
+2026-02-19 17:27:50 -  Exiting history()
+2026-02-19 17:27:50 - Exiting download()
+2026-02-19 17:27:50 - Fetched data for GC=F at 2026-02-19 11:47:00+00:00: [5003.70019531 5004.20019531 5002.70019531 5002.70019531    0.        ]
+2026-02-19 17:27:50 - Buffer updated, size: 30
+2026-02-19 17:27:50 - 2026-02-19 17:17:00+05:30 | Price: $5002.70 | Signal: 0.451 | Signal Std: 0.328 | Action: SELL | Portfolio: $9999998.40 | Trades Today: 5/1000
+2026-02-19 17:27:50 - Raw logits: [nan, nan, nan]
+2026-02-19 17:27:50 - Raw action probabilities: [0.046127885580062866, 0.6913629174232483, 0.26250919699668884]
+2026-02-19 17:27:50 - Trade attempt: 7
+2026-02-19 17:28:50 - Attempting to fetch data for GC=F
+2026-02-19 17:28:50 - Entering download()
+2026-02-19 17:28:50 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 17:28:50 -  Entering history()
+2026-02-19 17:28:50 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 17:28:50 -   Entering history()
+2026-02-19 17:28:50 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:28:50 -    Entering get()
+2026-02-19 17:28:50 -     Entering _make_request()
+2026-02-19 17:28:50 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 17:28:50 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:28:50 -      Entering _get_cookie_and_crumb()
+2026-02-19 17:28:50 - cookie_mode = 'basic'
+2026-02-19 17:28:50 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 17:28:50 -        Entering _get_cookie_basic()
+2026-02-19 17:28:50 - reusing cookie
+2026-02-19 17:28:50 -        Exiting _get_cookie_basic()
+2026-02-19 17:28:50 -        Entering _get_crumb_basic()
+2026-02-19 17:28:50 - reusing crumb
+2026-02-19 17:28:50 -        Exiting _get_crumb_basic()
+2026-02-19 17:28:50 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 17:28:50 -      Exiting _get_cookie_and_crumb()
+2026-02-19 17:28:51 - response code=200
+2026-02-19 17:28:51 -     Exiting _make_request()
+2026-02-19 17:28:51 -    Exiting get()
+2026-02-19 17:28:51 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 11:48:46
+2026-02-19 17:28:51 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:48:46-05:00
+2026-02-19 17:28:51 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:48:46-05:00
+2026-02-19 17:28:51 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:48:00-05:00
+2026-02-19 17:28:51 -   Exiting history()
+2026-02-19 17:28:51 -  Exiting history()
+2026-02-19 17:28:51 - Exiting download()
+2026-02-19 17:28:51 - Fetched data for GC=F at 2026-02-19 11:48:00+00:00: [5002.70019531 5003.39990234 5001.10009766 5001.60009766    0.        ]
+2026-02-19 17:28:51 - Buffer updated, size: 30
+2026-02-19 17:28:51 - 2026-02-19 17:18:00+05:30 | Price: $5001.60 | Signal: 0.417 | Signal Std: 0.411 | Action: SELL | Portfolio: $9999997.30 | Trades Today: 6/1000
+2026-02-19 17:28:51 - Raw logits: [nan, nan, nan]
+2026-02-19 17:28:51 - Raw action probabilities: [0.7973528504371643, 0.18889455497264862, 0.01375256571918726]
+2026-02-19 17:28:51 - Trade attempt: 8
+2026-02-19 17:29:51 - Attempting to fetch data for GC=F
+2026-02-19 17:29:51 - Entering download()
+2026-02-19 17:29:51 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 17:29:51 -  Entering history()
+2026-02-19 17:29:51 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 17:29:51 -   Entering history()
+2026-02-19 17:29:51 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:29:51 -    Entering get()
+2026-02-19 17:29:51 -     Entering _make_request()
+2026-02-19 17:29:51 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 17:29:51 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:29:51 -      Entering _get_cookie_and_crumb()
+2026-02-19 17:29:51 - cookie_mode = 'basic'
+2026-02-19 17:29:51 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 17:29:51 -        Entering _get_cookie_basic()
+2026-02-19 17:29:51 - reusing cookie
+2026-02-19 17:29:51 -        Exiting _get_cookie_basic()
+2026-02-19 17:29:51 -        Entering _get_crumb_basic()
+2026-02-19 17:29:51 - reusing crumb
+2026-02-19 17:29:51 -        Exiting _get_crumb_basic()
+2026-02-19 17:29:51 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 17:29:51 -      Exiting _get_cookie_and_crumb()
+2026-02-19 17:29:51 - response code=200
+2026-02-19 17:29:51 -     Exiting _make_request()
+2026-02-19 17:29:51 -    Exiting get()
+2026-02-19 17:29:51 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 11:49:43
+2026-02-19 17:29:51 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:49:43-05:00
+2026-02-19 17:29:51 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:49:43-05:00
+2026-02-19 17:29:51 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:49:00-05:00
+2026-02-19 17:29:51 -   Exiting history()
+2026-02-19 17:29:51 -  Exiting history()
+2026-02-19 17:29:51 - Exiting download()
+2026-02-19 17:29:51 - Fetched data for GC=F at 2026-02-19 11:49:00+00:00: [5003.20019531 5005.10009766 5003.10009766 5004.89990234    0.        ]
+2026-02-19 17:29:51 - Buffer updated, size: 30
+2026-02-19 17:29:51 - 2026-02-19 17:19:00+05:30 | Price: $5004.90 | Signal: 0.576 | Signal Std: 0.141 | Action: SELL | Portfolio: $9999997.30 | Trades Today: 6/1000
+2026-02-19 17:29:51 - Raw logits: [nan, nan, nan]
+2026-02-19 17:29:51 - Raw action probabilities: [0.3794105052947998, 0.4458380341529846, 0.17475146055221558]
+2026-02-19 17:29:51 - Trade attempt: 9
+2026-02-19 17:30:51 - Attempting to fetch data for GC=F
+2026-02-19 17:30:51 - Entering download()
+2026-02-19 17:30:51 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 17:30:51 -  Entering history()
+2026-02-19 17:30:51 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 17:30:51 -   Entering history()
+2026-02-19 17:30:51 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:30:51 -    Entering get()
+2026-02-19 17:30:51 -     Entering _make_request()
+2026-02-19 17:30:51 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 17:30:51 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:30:51 -      Entering _get_cookie_and_crumb()
+2026-02-19 17:30:51 - cookie_mode = 'basic'
+2026-02-19 17:30:51 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 17:30:51 -        Entering _get_cookie_basic()
+2026-02-19 17:30:51 - reusing cookie
+2026-02-19 17:30:51 -        Exiting _get_cookie_basic()
+2026-02-19 17:30:51 -        Entering _get_crumb_basic()
+2026-02-19 17:30:51 - reusing crumb
+2026-02-19 17:30:51 -        Exiting _get_crumb_basic()
+2026-02-19 17:30:51 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 17:30:51 -      Exiting _get_cookie_and_crumb()
+2026-02-19 17:31:01 - 
+1 Failed download:
+2026-02-19 17:31:01 - ['GC=F']: TypeError("'NoneType' object is not subscriptable")
+2026-02-19 17:31:01 - ['GC=F']: Traceback (most recent call last):
+  File "C:\Users\shash\AppData\Local\Programs\Python\Python313\Lib\site-packages\yfinance\multi.py", line 275, in _download_one
+    data = Ticker(ticker).history(
+            period=period, interval=interval,
+    ...<3 lines>...
+            rounding=rounding, keepna=keepna, timeout=timeout
+    )
+  File "C:\Users\shash\AppData\Local\Programs\Python\Python313\Lib\site-packages\yfinance\utils.py", line 95, in wrapper
+    result = func(*args, **kwargs)
+  File "C:\Users\shash\AppData\Local\Programs\Python\Python313\Lib\site-packages\yfinance\base.py", line 129, in history
+    return self._lazy_load_price_history().history(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\shash\AppData\Local\Programs\Python\Python313\Lib\site-packages\yfinance\utils.py", line 95, in wrapper
+    result = func(*args, **kwargs)
+  File "C:\Users\shash\AppData\Local\Programs\Python\Python313\Lib\site-packages\yfinance\scrapers\history.py", line 224, in history
+    if data['chart']['result'] is None:
+       ~~~~^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+2026-02-19 17:31:01 - Exiting download()
+2026-02-19 17:31:01 - No real-time data received for GC=F
+2026-02-19 17:31:31 - Attempting to fetch data for GC=F
+2026-02-19 17:31:31 - Entering download()
+2026-02-19 17:31:31 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 17:31:31 -  Entering history()
+2026-02-19 17:31:31 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 17:31:31 -   Entering history()
+2026-02-19 17:31:31 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:31:31 -    Entering get()
+2026-02-19 17:31:31 -     Entering _make_request()
+2026-02-19 17:31:31 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 17:31:31 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:31:31 -      Entering _get_cookie_and_crumb()
+2026-02-19 17:31:31 - cookie_mode = 'basic'
+2026-02-19 17:31:31 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 17:31:31 -        Entering _get_cookie_basic()
+2026-02-19 17:31:31 - reusing cookie
+2026-02-19 17:31:31 -        Exiting _get_cookie_basic()
+2026-02-19 17:31:31 -        Entering _get_crumb_basic()
+2026-02-19 17:31:31 - reusing crumb
+2026-02-19 17:31:31 -        Exiting _get_crumb_basic()
+2026-02-19 17:31:31 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 17:31:31 -      Exiting _get_cookie_and_crumb()
+2026-02-19 17:31:40 - response code=200
+2026-02-19 17:31:40 -     Exiting _make_request()
+2026-02-19 17:31:40 -    Exiting get()
+2026-02-19 17:31:40 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 11:51:34
+2026-02-19 17:31:40 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:51:34-05:00
+2026-02-19 17:31:40 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:51:34-05:00
+2026-02-19 17:31:40 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:51:00-05:00
+2026-02-19 17:31:40 -   Exiting history()
+2026-02-19 17:31:40 -  Exiting history()
+2026-02-19 17:31:40 - Exiting download()
+2026-02-19 17:31:40 - Fetched data for GC=F at 2026-02-19 11:51:00+00:00: [5003.39990234 5003.79980469 4999.39990234 5003.60009766    0.        ]
+2026-02-19 17:31:40 - Buffer updated, size: 30
+2026-02-19 17:31:40 - Saved replay buffer to ./realtime_checkpoints\replay_buffer.pkl
+2026-02-19 17:31:40 - 2026-02-19 17:21:00+05:30 | Price: $5003.60 | Signal: 0.522 | Signal Std: 0.263 | Action: BUY | Portfolio: $9999997.30 | Trades Today: 7/1000
+2026-02-19 17:31:40 - Raw logits: [nan, nan, nan]
+2026-02-19 17:31:40 - Raw action probabilities: [0.5826883316040039, 0.05855334550142288, 0.3587583601474762]
+2026-02-19 17:31:40 - Trade attempt: 10
+2026-02-19 17:32:40 - Attempting to fetch data for GC=F
+2026-02-19 17:32:40 - Entering download()
+2026-02-19 17:32:40 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 17:32:40 -  Entering history()
+2026-02-19 17:32:40 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 17:32:40 -   Entering history()
+2026-02-19 17:32:40 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:32:40 -    Entering get()
+2026-02-19 17:32:40 -     Entering _make_request()
+2026-02-19 17:32:40 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 17:32:40 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 17:32:40 -      Entering _get_cookie_and_crumb()
+2026-02-19 17:32:40 - cookie_mode = 'basic'
+2026-02-19 17:32:40 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 17:32:40 -        Entering _get_cookie_basic()
+2026-02-19 17:32:40 - reusing cookie
+2026-02-19 17:32:40 -        Exiting _get_cookie_basic()
+2026-02-19 17:32:40 -        Entering _get_crumb_basic()
+2026-02-19 17:32:40 - reusing crumb
+2026-02-19 17:32:40 -        Exiting _get_crumb_basic()
+2026-02-19 17:32:40 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 17:32:40 -      Exiting _get_cookie_and_crumb()
+2026-02-19 17:32:41 - response code=200
+2026-02-19 17:32:41 -     Exiting _make_request()
+2026-02-19 17:32:41 -    Exiting get()
+2026-02-19 17:32:41 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 11:52:33
+2026-02-19 17:32:41 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:52:33-05:00
+2026-02-19 17:32:41 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:52:33-05:00
+2026-02-19 17:32:41 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 06:52:00-05:00
+2026-02-19 17:32:41 -   Exiting history()
+2026-02-19 17:32:41 -  Exiting history()
+2026-02-19 17:32:41 - Exiting download()
+2026-02-19 17:32:41 - Fetched data for GC=F at 2026-02-19 11:52:00+00:00: [5001.29980469 5002.29980469 4997.20019531 5001.79980469    0.        ]
+2026-02-19 17:32:41 - Buffer updated, size: 30
+2026-02-19 17:32:41 - 2026-02-19 17:22:00+05:30 | Price: $5001.80 | Signal: 0.509 | Signal Std: 0.212 | Action: SELL | Portfolio: $9999995.50 | Trades Today: 8/1000
+2026-02-19 17:32:41 - Raw logits: [nan, nan, nan]
+2026-02-19 17:32:41 - Raw action probabilities: [0.5409569144248962, 0.11735968291759491, 0.34168338775634766]
+2026-02-19 17:32:41 - Trade attempt: 11
+2026-02-19 18:57:55 - Using proactor: IocpProactor
+2026-02-19 18:57:55 - Entering download()
+2026-02-19 18:57:55 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 18:57:55 -  Entering history()
+2026-02-19 18:57:55 - ('CREATE TABLE IF NOT EXISTS "_tz_kv" ("key" VARCHAR(255) NOT NULL PRIMARY KEY, "value" VARCHAR(255)) WITHOUT ROWID', [])
+2026-02-19 18:57:55 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 18:57:58 -   Entering history()
+2026-02-19 18:57:58 - GC=F: Yahoo GET parameters: {'range': '7d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 18:57:58 -    Entering get()
+2026-02-19 18:57:58 -     Entering _make_request()
+2026-02-19 18:57:58 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 18:57:58 - params={'range': '7d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 18:57:58 -      Entering _get_cookie_and_crumb()
+2026-02-19 18:57:58 - cookie_mode = 'basic'
+2026-02-19 18:57:58 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 18:57:58 -        Entering _get_cookie_basic()
+2026-02-19 18:57:58 -         Entering _load_cookie_curlCffi()
+2026-02-19 18:57:58 - ('CREATE TABLE IF NOT EXISTS "_cookieschema" ("strategy" VARCHAR(255) NOT NULL PRIMARY KEY, "fetch_date" DATETIME NOT NULL, "cookie_bytes" BLOB NOT NULL) WITHOUT ROWID', [])
+2026-02-19 18:57:58 - ('SELECT "t1"."strategy", "t1"."fetch_date", "t1"."cookie_bytes" FROM "_cookieschema" AS "t1" WHERE ("t1"."strategy" = ?) LIMIT ? OFFSET ?', ['curlCffi', 1, 0])
+2026-02-19 18:57:58 -         Exiting _load_cookie_curlCffi()
+2026-02-19 18:57:58 - reusing persistent cookie
+2026-02-19 18:57:58 -        Exiting _get_cookie_basic()
+2026-02-19 18:57:58 -        Entering _get_crumb_basic()
+2026-02-19 18:57:58 -         Entering _get_cookie_basic()
+2026-02-19 18:57:58 - reusing cookie
+2026-02-19 18:57:58 -         Exiting _get_cookie_basic()
+2026-02-19 18:57:59 - crumb = 'Fu35KFQTz04'
+2026-02-19 18:57:59 -        Exiting _get_crumb_basic()
+2026-02-19 18:57:59 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 18:57:59 -      Exiting _get_cookie_and_crumb()
+2026-02-19 18:57:59 - response code=200
+2026-02-19 18:57:59 -     Exiting _make_request()
+2026-02-19 18:57:59 -    Exiting get()
+2026-02-19 18:57:59 - GC=F: yfinance received OHLC data: 2026-02-11 05:00:00 -> 2026-02-19 13:17:54
+2026-02-19 18:57:59 - GC=F: OHLC after cleaning: 2026-02-11 00:00:00-05:00 -> 2026-02-19 08:17:54-05:00
+2026-02-19 18:57:59 - GC=F: OHLC after combining events: 2026-02-11 00:00:00-05:00 -> 2026-02-19 08:17:54-05:00
+2026-02-19 18:57:59 - GC=F: yfinance returning OHLC: 2026-02-11 00:00:00-05:00 -> 2026-02-19 08:17:00-05:00
+2026-02-19 18:57:59 -   Exiting history()
+2026-02-19 18:57:59 -  Exiting history()
+2026-02-19 18:57:59 - Exiting download()
+2026-02-19 18:57:59 - Buffer updated, size: 1
+2026-02-19 18:57:59 - Buffering: 1/29 points, ~28m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 2
+2026-02-19 18:57:59 - Buffering: 2/29 points, ~27m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 3
+2026-02-19 18:57:59 - Buffering: 3/29 points, ~26m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 4
+2026-02-19 18:57:59 - Buffering: 4/29 points, ~25m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 5
+2026-02-19 18:57:59 - Buffering: 5/29 points, ~24m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 6
+2026-02-19 18:57:59 - Buffering: 6/29 points, ~23m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 7
+2026-02-19 18:57:59 - Buffering: 7/29 points, ~22m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 8
+2026-02-19 18:57:59 - Buffering: 8/29 points, ~21m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 9
+2026-02-19 18:57:59 - Buffering: 9/29 points, ~20m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 10
+2026-02-19 18:57:59 - Buffering: 10/29 points, ~19m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 11
+2026-02-19 18:57:59 - Buffering: 11/29 points, ~18m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 12
+2026-02-19 18:57:59 - Buffering: 12/29 points, ~17m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 13
+2026-02-19 18:57:59 - Buffering: 13/29 points, ~16m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 14
+2026-02-19 18:57:59 - Buffering: 14/29 points, ~15m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 15
+2026-02-19 18:57:59 - Buffering: 15/29 points, ~14m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 16
+2026-02-19 18:57:59 - Buffering: 16/29 points, ~13m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 17
+2026-02-19 18:57:59 - Buffering: 17/29 points, ~12m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 18
+2026-02-19 18:57:59 - Buffering: 18/29 points, ~11m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 19
+2026-02-19 18:57:59 - Buffering: 19/29 points, ~10m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 20
+2026-02-19 18:57:59 - Buffering: 20/29 points, ~9m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 21
+2026-02-19 18:57:59 - Buffering: 21/29 points, ~8m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 22
+2026-02-19 18:57:59 - Buffering: 22/29 points, ~7m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 23
+2026-02-19 18:57:59 - Buffering: 23/29 points, ~6m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 24
+2026-02-19 18:57:59 - Buffering: 24/29 points, ~5m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 25
+2026-02-19 18:57:59 - Buffering: 25/29 points, ~4m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 26
+2026-02-19 18:57:59 - Buffering: 26/29 points, ~3m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 27
+2026-02-19 18:57:59 - Buffering: 27/29 points, ~2m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 28
+2026-02-19 18:57:59 - Buffering: 28/29 points, ~1m remaining
+2026-02-19 18:57:59 - Buffer updated, size: 29
+2026-02-19 18:57:59 - Scaler fitted with 29 points, trading can begin
+2026-02-19 18:57:59 - Ticker GC=F, Attempt 1: Pre-populated 29 historical points (2026-02-11 05:00:00+00:00 to 2026-02-19 13:17:00+00:00)
+2026-02-19 18:57:59 - Loaded GRU checkpoint
+2026-02-19 18:57:59 - Loaded ALSTM checkpoint
+2026-02-19 18:57:59 - Loaded Transformer checkpoint
+2026-02-19 18:57:59 - Loaded critic checkpoint
+2026-02-19 18:57:59 - Loaded replay buffer from ./realtime_checkpoints\replay_buffer.pkl with 10 experiences
+2026-02-19 18:58:01 - Attempting to fetch data for GC=F
+2026-02-19 18:58:01 - Entering download()
+2026-02-19 18:58:01 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 18:58:01 -  Entering history()
+2026-02-19 18:58:01 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 18:58:01 -   Entering history()
+2026-02-19 18:58:01 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 18:58:01 -    Entering get()
+2026-02-19 18:58:01 -     Entering _make_request()
+2026-02-19 18:58:01 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 18:58:01 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 18:58:01 -      Entering _get_cookie_and_crumb()
+2026-02-19 18:58:01 - cookie_mode = 'basic'
+2026-02-19 18:58:01 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 18:58:01 -        Entering _get_cookie_basic()
+2026-02-19 18:58:01 - reusing cookie
+2026-02-19 18:58:01 -        Exiting _get_cookie_basic()
+2026-02-19 18:58:01 -        Entering _get_crumb_basic()
+2026-02-19 18:58:01 - reusing crumb
+2026-02-19 18:58:01 -        Exiting _get_crumb_basic()
+2026-02-19 18:58:01 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 18:58:01 -      Exiting _get_cookie_and_crumb()
+2026-02-19 18:58:01 - response code=200
+2026-02-19 18:58:01 -     Exiting _make_request()
+2026-02-19 18:58:01 -    Exiting get()
+2026-02-19 18:58:01 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 13:17:54
+2026-02-19 18:58:01 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:17:54-05:00
+2026-02-19 18:58:01 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:17:54-05:00
+2026-02-19 18:58:01 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:17:00-05:00
+2026-02-19 18:58:01 -   Exiting history()
+2026-02-19 18:58:01 -  Exiting history()
+2026-02-19 18:58:01 - Exiting download()
+2026-02-19 18:58:01 - Fetched data for GC=F at 2026-02-19 13:17:00+00:00: [5003.29980469 5003.29980469 5002.39990234 5003.            0.        ]
+2026-02-19 18:58:01 - Reached 29/29 points
+2026-02-19 18:58:01 - Continued buffering at 29 points
+2026-02-19 18:58:01 - Buffer updated, size: 30
+2026-02-19 18:58:02 - 2026-02-19 18:47:00+05:30 | Price: $5003.00 | Signal: 0.582 | Signal Std: 0.232 | Action: BUY | Portfolio: $10000000.00 | Trades Today: 1/1000
+2026-02-19 18:58:02 - Raw logits: [nan, nan, nan]
+2026-02-19 18:58:02 - Raw action probabilities: [0.5146905183792114, 0.07149357348680496, 0.4138158857822418]
+2026-02-19 18:58:02 - Trade attempt: 1
+2026-02-19 18:59:02 - Attempting to fetch data for GC=F
+2026-02-19 18:59:02 - Entering download()
+2026-02-19 18:59:02 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 18:59:02 -  Entering history()
+2026-02-19 18:59:02 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 18:59:02 -   Entering history()
+2026-02-19 18:59:02 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 18:59:02 -    Entering get()
+2026-02-19 18:59:02 -     Entering _make_request()
+2026-02-19 18:59:02 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 18:59:02 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 18:59:02 -      Entering _get_cookie_and_crumb()
+2026-02-19 18:59:02 - cookie_mode = 'basic'
+2026-02-19 18:59:02 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 18:59:02 -        Entering _get_cookie_basic()
+2026-02-19 18:59:02 - reusing cookie
+2026-02-19 18:59:02 -        Exiting _get_cookie_basic()
+2026-02-19 18:59:02 -        Entering _get_crumb_basic()
+2026-02-19 18:59:02 - reusing crumb
+2026-02-19 18:59:02 -        Exiting _get_crumb_basic()
+2026-02-19 18:59:02 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 18:59:02 -      Exiting _get_cookie_and_crumb()
+2026-02-19 18:59:02 - response code=200
+2026-02-19 18:59:02 -     Exiting _make_request()
+2026-02-19 18:59:02 -    Exiting get()
+2026-02-19 18:59:02 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 13:18:59
+2026-02-19 18:59:02 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:18:59-05:00
+2026-02-19 18:59:02 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:18:59-05:00
+2026-02-19 18:59:02 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:18:00-05:00
+2026-02-19 18:59:02 -   Exiting history()
+2026-02-19 18:59:02 -  Exiting history()
+2026-02-19 18:59:02 - Exiting download()
+2026-02-19 18:59:02 - Fetched data for GC=F at 2026-02-19 13:18:00+00:00: [5003.29980469 5003.39990234 5001.39990234 5002.70019531    0.        ]
+2026-02-19 18:59:02 - Buffer updated, size: 30
+2026-02-19 18:59:02 - 2026-02-19 18:48:00+05:30 | Price: $5002.70 | Signal: 0.403 | Signal Std: 0.453 | Action: BUY | Portfolio: $9999999.70 | Trades Today: 2/1000
+2026-02-19 18:59:02 - Raw logits: [nan, nan, nan]
+2026-02-19 18:59:02 - Raw action probabilities: [0.848679780960083, 0.15127705037593842, 4.3186282709939405e-05]
+2026-02-19 18:59:02 - Trade attempt: 2
+2026-02-19 19:00:02 - Attempting to fetch data for GC=F
+2026-02-19 19:00:02 - Entering download()
+2026-02-19 19:00:02 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 19:00:02 -  Entering history()
+2026-02-19 19:00:02 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 19:00:02 -   Entering history()
+2026-02-19 19:00:02 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 19:00:02 -    Entering get()
+2026-02-19 19:00:02 -     Entering _make_request()
+2026-02-19 19:00:02 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 19:00:02 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 19:00:02 -      Entering _get_cookie_and_crumb()
+2026-02-19 19:00:02 - cookie_mode = 'basic'
+2026-02-19 19:00:02 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 19:00:02 -        Entering _get_cookie_basic()
+2026-02-19 19:00:02 - reusing cookie
+2026-02-19 19:00:02 -        Exiting _get_cookie_basic()
+2026-02-19 19:00:02 -        Entering _get_crumb_basic()
+2026-02-19 19:00:02 - reusing crumb
+2026-02-19 19:00:02 -        Exiting _get_crumb_basic()
+2026-02-19 19:00:02 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 19:00:02 -      Exiting _get_cookie_and_crumb()
+2026-02-19 19:00:02 - response code=200
+2026-02-19 19:00:02 -     Exiting _make_request()
+2026-02-19 19:00:02 -    Exiting get()
+2026-02-19 19:00:02 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 13:19:40
+2026-02-19 19:00:02 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:19:40-05:00
+2026-02-19 19:00:02 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:19:40-05:00
+2026-02-19 19:00:02 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:19:00-05:00
+2026-02-19 19:00:02 -   Exiting history()
+2026-02-19 19:00:02 -  Exiting history()
+2026-02-19 19:00:02 - Exiting download()
+2026-02-19 19:00:02 - Fetched data for GC=F at 2026-02-19 13:19:00+00:00: [5002.79980469 5003.70019531 5002.60009766 5003.39990234    0.        ]
+2026-02-19 19:00:02 - Buffer updated, size: 30
+2026-02-19 19:00:02 - 2026-02-19 18:49:00+05:30 | Price: $5003.40 | Signal: 0.368 | Signal Std: 0.501 | Action: BUY | Portfolio: $10000001.10 | Trades Today: 3/1000
+2026-02-19 19:00:02 - Raw logits: [nan, nan, nan]
+2026-02-19 19:00:02 - Raw action probabilities: [0.017189063131809235, 0.07198511809110641, 0.9108258485794067]
+2026-02-19 19:00:02 - Trade attempt: 3
+2026-02-19 19:00:02 - Saved model checkpoints
+2026-02-19 19:01:02 - Attempting to fetch data for GC=F
+2026-02-19 19:01:02 - Entering download()
+2026-02-19 19:01:02 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 19:01:02 -  Entering history()
+2026-02-19 19:01:02 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 19:01:02 -   Entering history()
+2026-02-19 19:01:02 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 19:01:02 -    Entering get()
+2026-02-19 19:01:02 -     Entering _make_request()
+2026-02-19 19:01:02 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 19:01:02 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 19:01:02 -      Entering _get_cookie_and_crumb()
+2026-02-19 19:01:02 - cookie_mode = 'basic'
+2026-02-19 19:01:02 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 19:01:02 -        Entering _get_cookie_basic()
+2026-02-19 19:01:02 - reusing cookie
+2026-02-19 19:01:02 -        Exiting _get_cookie_basic()
+2026-02-19 19:01:02 -        Entering _get_crumb_basic()
+2026-02-19 19:01:02 - reusing crumb
+2026-02-19 19:01:02 -        Exiting _get_crumb_basic()
+2026-02-19 19:01:02 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 19:01:02 -      Exiting _get_cookie_and_crumb()
+2026-02-19 19:01:03 - response code=200
+2026-02-19 19:01:03 -     Exiting _make_request()
+2026-02-19 19:01:03 -    Exiting get()
+2026-02-19 19:01:03 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 13:20:56
+2026-02-19 19:01:03 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:20:56-05:00
+2026-02-19 19:01:03 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:20:56-05:00
+2026-02-19 19:01:03 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:20:00-05:00
+2026-02-19 19:01:03 -   Exiting history()
+2026-02-19 19:01:03 -  Exiting history()
+2026-02-19 19:01:03 - Exiting download()
+2026-02-19 19:01:03 - Fetched data for GC=F at 2026-02-19 13:20:00+00:00: [5003.         5004.79980469 5001.         5001.70019531    0.        ]
+2026-02-19 19:01:03 - Buffer updated, size: 30
+2026-02-19 19:01:03 - 2026-02-19 18:50:00+05:30 | Price: $5001.70 | Signal: 0.515 | Signal Std: 0.266 | Action: HOLD | Portfolio: $9999996.00 | Trades Today: 3/1000
+2026-02-19 19:01:03 - Raw logits: [nan, nan, nan]
+2026-02-19 19:01:03 - Raw action probabilities: [0.35071349143981934, 0.05896920710802078, 0.5903173089027405]
+2026-02-19 19:01:03 - Trade attempt: 4
+2026-02-19 19:02:03 - Attempting to fetch data for GC=F
+2026-02-19 19:02:03 - Entering download()
+2026-02-19 19:02:03 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 19:02:03 -  Entering history()
+2026-02-19 19:02:03 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 19:02:03 -   Entering history()
+2026-02-19 19:02:03 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 19:02:03 -    Entering get()
+2026-02-19 19:02:03 -     Entering _make_request()
+2026-02-19 19:02:03 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 19:02:03 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 19:02:03 -      Entering _get_cookie_and_crumb()
+2026-02-19 19:02:03 - cookie_mode = 'basic'
+2026-02-19 19:02:03 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 19:02:03 -        Entering _get_cookie_basic()
+2026-02-19 19:02:03 - reusing cookie
+2026-02-19 19:02:03 -        Exiting _get_cookie_basic()
+2026-02-19 19:02:03 -        Entering _get_crumb_basic()
+2026-02-19 19:02:03 - reusing crumb
+2026-02-19 19:02:03 -        Exiting _get_crumb_basic()
+2026-02-19 19:02:03 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 19:02:03 -      Exiting _get_cookie_and_crumb()
+2026-02-19 19:02:03 - response code=200
+2026-02-19 19:02:03 -     Exiting _make_request()
+2026-02-19 19:02:03 -    Exiting get()
+2026-02-19 19:02:03 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 13:21:56
+2026-02-19 19:02:03 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:21:56-05:00
+2026-02-19 19:02:03 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:21:56-05:00
+2026-02-19 19:02:03 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:21:00-05:00
+2026-02-19 19:02:03 -   Exiting history()
+2026-02-19 19:02:03 -  Exiting history()
+2026-02-19 19:02:03 - Exiting download()
+2026-02-19 19:02:03 - Fetched data for GC=F at 2026-02-19 13:21:00+00:00: [5002.         5002.         4999.29980469 5002.            0.        ]
+2026-02-19 19:02:03 - Buffer updated, size: 30
+2026-02-19 19:02:03 - 2026-02-19 18:51:00+05:30 | Price: $5002.00 | Signal: 0.546 | Signal Std: 0.116 | Action: SELL | Portfolio: $9999996.90 | Trades Today: 4/1000
+2026-02-19 19:02:03 - Raw logits: [nan, nan, nan]
+2026-02-19 19:02:03 - Raw action probabilities: [0.20734886825084686, 0.35680055618286133, 0.435850590467453]
+2026-02-19 19:02:03 - Trade attempt: 5
+2026-02-19 19:03:03 - Attempting to fetch data for GC=F
+2026-02-19 19:03:03 - Entering download()
+2026-02-19 19:03:03 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 19:03:03 -  Entering history()
+2026-02-19 19:03:03 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 19:03:03 -   Entering history()
+2026-02-19 19:03:03 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 19:03:03 -    Entering get()
+2026-02-19 19:03:03 -     Entering _make_request()
+2026-02-19 19:03:03 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 19:03:03 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 19:03:03 -      Entering _get_cookie_and_crumb()
+2026-02-19 19:03:03 - cookie_mode = 'basic'
+2026-02-19 19:03:03 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 19:03:03 -        Entering _get_cookie_basic()
+2026-02-19 19:03:03 - reusing cookie
+2026-02-19 19:03:03 -        Exiting _get_cookie_basic()
+2026-02-19 19:03:03 -        Entering _get_crumb_basic()
+2026-02-19 19:03:03 - reusing crumb
+2026-02-19 19:03:03 -        Exiting _get_crumb_basic()
+2026-02-19 19:03:03 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 19:03:03 -      Exiting _get_cookie_and_crumb()
+2026-02-19 19:03:04 - response code=200
+2026-02-19 19:03:04 -     Exiting _make_request()
+2026-02-19 19:03:04 -    Exiting get()
+2026-02-19 19:03:04 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 13:22:57
+2026-02-19 19:03:04 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:22:57-05:00
+2026-02-19 19:03:04 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:22:57-05:00
+2026-02-19 19:03:04 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:22:00-05:00
+2026-02-19 19:03:04 -   Exiting history()
+2026-02-19 19:03:04 -  Exiting history()
+2026-02-19 19:03:04 - Exiting download()
+2026-02-19 19:03:04 - Fetched data for GC=F at 2026-02-19 13:22:00+00:00: [5002.89990234 5003.         5001.10009766 5002.70019531    0.        ]
+2026-02-19 19:03:04 - Buffer updated, size: 30
+2026-02-19 19:03:04 - 2026-02-19 18:52:00+05:30 | Price: $5002.70 | Signal: 0.638 | Signal Std: 0.276 | Action: SELL | Portfolio: $9999998.30 | Trades Today: 5/1000
+2026-02-19 19:03:04 - Raw logits: [nan, nan, nan]
+2026-02-19 19:03:04 - Raw action probabilities: [0.5022839307785034, 0.014500847086310387, 0.48321521282196045]
+2026-02-19 19:03:04 - Trade attempt: 6
+2026-02-19 19:04:04 - Attempting to fetch data for GC=F
+2026-02-19 19:04:04 - Entering download()
+2026-02-19 19:04:04 - Disabling multithreading because DEBUG logging enabled
+2026-02-19 19:04:04 -  Entering history()
+2026-02-19 19:04:04 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GC=F', 1, 0])
+2026-02-19 19:04:04 -   Entering history()
+2026-02-19 19:04:04 - GC=F: Yahoo GET parameters: {'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 19:04:04 -    Entering get()
+2026-02-19 19:04:04 -     Entering _make_request()
+2026-02-19 19:04:04 - url=https://query2.finance.yahoo.com/v8/finance/chart/GC=F
+2026-02-19 19:04:04 - params={'range': '1d', 'interval': '1m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-02-19 19:04:04 -      Entering _get_cookie_and_crumb()
+2026-02-19 19:04:04 - cookie_mode = 'basic'
+2026-02-19 19:04:04 -       Entering _get_cookie_and_crumb_basic()
+2026-02-19 19:04:04 -        Entering _get_cookie_basic()
+2026-02-19 19:04:04 - reusing cookie
+2026-02-19 19:04:04 -        Exiting _get_cookie_basic()
+2026-02-19 19:04:04 -        Entering _get_crumb_basic()
+2026-02-19 19:04:04 - reusing crumb
+2026-02-19 19:04:04 -        Exiting _get_crumb_basic()
+2026-02-19 19:04:04 -       Exiting _get_cookie_and_crumb_basic()
+2026-02-19 19:04:04 -      Exiting _get_cookie_and_crumb()
+2026-02-19 19:04:04 - response code=200
+2026-02-19 19:04:04 -     Exiting _make_request()
+2026-02-19 19:04:04 -    Exiting get()
+2026-02-19 19:04:04 - GC=F: yfinance received OHLC data: 2026-02-19 05:00:00 -> 2026-02-19 13:23:56
+2026-02-19 19:04:04 - GC=F: OHLC after cleaning: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:23:56-05:00
+2026-02-19 19:04:04 - GC=F: OHLC after combining events: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:23:56-05:00
+2026-02-19 19:04:04 - GC=F: yfinance returning OHLC: 2026-02-19 00:00:00-05:00 -> 2026-02-19 08:23:00-05:00
+2026-02-19 19:04:04 -   Exiting history()
+2026-02-19 19:04:04 -  Exiting history()
+2026-02-19 19:04:04 - Exiting download()
+2026-02-19 19:04:04 - Fetched data for GC=F at 2026-02-19 13:23:00+00:00: [5002.70019531 5006.70019531 5002.5        5005.60009766    0.        ]
+2026-02-19 19:04:04 - Buffer updated, size: 30
+2026-02-19 19:04:04 - 2026-02-19 18:53:00+05:30 | Price: $5005.60 | Signal: 0.481 | Signal Std: 0.307 | Action: SELL | Portfolio: $10000001.20 | Trades Today: 6/1000
+2026-02-19 19:04:04 - Raw logits: [nan, nan, nan]
+2026-02-19 19:04:04 - Raw action probabilities: [0.652204155921936, 0.04057854413986206, 0.3072172701358795]
+2026-02-19 19:04:04 - Trade attempt: 7
